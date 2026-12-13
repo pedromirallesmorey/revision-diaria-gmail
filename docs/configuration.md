@@ -1,0 +1,3 @@
+# Configuración y privacidad
+
+La plantilla usa tablas de presentación y estilos inline. Sustituye los marcadores por datos escapados en HTML, repite o elimina tarjetas según los asuntos reales y valida que los enlaces apunten al mensaje correcto de Gmail. No publiques informes reales. Envía también una alternativa de texto plano. La demo es estática y no solicita acceso a Gmail. Los clientes de correo pueden alterar colores o bordes. Verifica permisos, horario, destinatario y resultados en tu cuenta. No incluyas credenciales, tokens ni direcciones privadas en commits. Para publicar la demo, habilita GitHub Pages desde Settings > Pages, rama main y carpeta raíz, si está disponible.
